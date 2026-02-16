@@ -1,0 +1,22 @@
+# Ignore virtual environment
+.venv/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# VS Code settings
+.vscode/
+
+# Environment variables / secrets
+.env
+
+# Logs
+*.log
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+.pytest_cache/
